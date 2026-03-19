@@ -1,0 +1,14 @@
+C:\Users\HP\Music\FatimahSmartATM\bin\Debug\net8.0\FatimahSmartATM.exe
+C:\Users\HP\Music\FatimahSmartATM\bin\Debug\net8.0\FatimahSmartATM.deps.json
+C:\Users\HP\Music\FatimahSmartATM\bin\Debug\net8.0\FatimahSmartATM.runtimeconfig.json
+C:\Users\HP\Music\FatimahSmartATM\bin\Debug\net8.0\FatimahSmartATM.dll
+C:\Users\HP\Music\FatimahSmartATM\bin\Debug\net8.0\FatimahSmartATM.pdb
+C:\Users\HP\Music\FatimahSmartATM\obj\Debug\net8.0\FatimahSmartATM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Music\FatimahSmartATM\obj\Debug\net8.0\FatimahSmartATM.AssemblyInfoInputs.cache
+C:\Users\HP\Music\FatimahSmartATM\obj\Debug\net8.0\FatimahSmartATM.AssemblyInfo.cs
+C:\Users\HP\Music\FatimahSmartATM\obj\Debug\net8.0\FatimahSmartATM.csproj.CoreCompileInputs.cache
+C:\Users\HP\Music\FatimahSmartATM\obj\Debug\net8.0\FatimahSmartATM.dll
+C:\Users\HP\Music\FatimahSmartATM\obj\Debug\net8.0\refint\FatimahSmartATM.dll
+C:\Users\HP\Music\FatimahSmartATM\obj\Debug\net8.0\FatimahSmartATM.pdb
+C:\Users\HP\Music\FatimahSmartATM\obj\Debug\net8.0\FatimahSmartATM.genruntimeconfig.cache
+C:\Users\HP\Music\FatimahSmartATM\obj\Debug\net8.0\ref\FatimahSmartATM.dll
